@@ -78,9 +78,12 @@ def census(bits, path, chunk, native=None, audit=True):
     if not 2 <= bits <= 30 or chunk < 1:
         raise ValueError("census requires 2 <= B <= 30 and chunk >= 1")
     config = json.dumps([1, bits, audit, "native" if native else "python"])
+    provenance = metadata()
     start = time.perf_counter()
     db = sqlite3.connect(path)
     try:
+        # A read-only audit can keep a snapshot while the collector builds its index.
+        db.execute("pragma journal_mode=wal")
         db.create_collation("ratio", compare_ratio)
         with db:
             db.execute("create table if not exists config (id integer primary key, settings text)")
@@ -88,7 +91,13 @@ def census(bits, path, chunk, native=None, audit=True):
             if db.execute("select settings from config").fetchone()[0] != config:
                 raise ValueError("checkpoint settings differ")
             db.execute("create table if not exists samples "
-                       "(n integer primary key, ht text not null, gain text not null)")
+                       "(n integer primary key, ht text not null, hc text not null, gain text not null)")
+            if "hc" not in {col[1] for col in db.execute("pragma table_info(samples)")}:
+                # All starts here are odd and >=3: their first T image exceeds n,
+                # and each new T maximum is the half-image of a C odd step.
+                db.execute("alter table samples add column hc text")
+                db.create_function("standard_peak", 1, lambda ht: str(2 * int(ht)))
+                db.execute("update samples set hc=standard_peak(ht)")
         step = 2 * chunk
         first = (1 << (bits - 1)) + 1
         last = db.execute("select max(n) from samples").fetchone()[0]
@@ -98,15 +107,15 @@ def census(bits, path, chunk, native=None, audit=True):
                 orbit = native.checked(n, bits - 1).orbit if native else evaluate(n, bits - 1)
                 if not orbit.exact or (audit and orbit != reference(n, bits - 1)):
                     raise ArithmeticError(f"orbit mismatch at {n}")
-                rows.append((n, str(orbit.ht), f"{orbit.ht}/{n}"))
+                rows.append((n, str(orbit.ht), str(orbit.hc), f"{orbit.ht}/{n}"))
             with db:
-                db.executemany("insert into samples values (?,?,?)", rows)
+                db.executemany("insert into samples(n,ht,hc,gain) values (?,?,?,?)", rows)
         if db.execute("select count(*) from samples").fetchone()[0] != population(bits):
             raise ArithmeticError("incomplete block")
         with db:
             db.execute("create index if not exists by_gain on samples(gain collate ratio,n)")
         report = summarize_census(db, bits)
-        report.update(metadata=metadata(), audited_all=audit, backend="C+fallback" if native else "Python",
+        report.update(metadata=provenance, audited_all=audit, backend="C+fallback" if native else "Python",
                       resumed_after=None if last is None else str(last),
                       invocation_seconds=time.perf_counter() - start)
         return report
@@ -216,23 +225,36 @@ def estimate(bits, draws, seed, p, threshold):
         raise ValueError("require positive draws and threshold")
     rng = random.Random(seed)
     start = time.perf_counter()
-    weights, contributions = [], []
+    weighted_gains, contributions = [], []
     hits = 0
     for _ in range(draws):
         n, w = m2(bits, p, rng)
         h = evaluate(n, bits - 1).ht
         reached = h * threshold.denominator >= n * threshold.numerator
         hits += reached
-        weights.append(float(w))
+        weighted_gains.append((Fraction(h, n), float(w)))
         contributions.append(float(w) if reached else 0.0)
     tail = statistics.fmean(contributions)
+    total_weight = math.fsum(w for _, w in weighted_gains)
+    quantiles = {}
+    cumulative = 0.0
+    levels = iter((0.50, 0.90, 0.99, 0.999))
+    level = next(levels)
+    for gain, w in sorted(weighted_gains):
+        cumulative += w
+        while level is not None and cumulative >= level * total_weight:
+            quantiles[str(level)] = str(gain)
+            level = next(levels, None)
+        if level is None:
+            break
     # Each independent mixture draw contributes a value in [0, 10].
     radius = 10 * math.sqrt(math.log(40) / (2 * draws))
     return dict(seed=seed, p=str(p), mixture_uniform="1/10", draws=draws, hits=hits,
                 tail_probability=tail, interval95=[max(0, tail-radius), min(1, tail+radius)],
                 interval_method="Hoeffding, bounded iid contributions",
                 contribution_variance=statistics.variance(contributions) if draws > 1 else None,
-                ess=math.fsum(weights)**2 / math.fsum(w*w for w in weights),
+                weighted_gain_quantiles=quantiles,
+                ess=total_weight**2 / math.fsum(w*w for _, w in weighted_gains),
                 seconds=time.perf_counter() - start)
 
 

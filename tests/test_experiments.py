@@ -16,8 +16,19 @@ class Experiments(unittest.TestCase):
             first = census(9, path, 11)
             with closing(sqlite3.connect(path)) as db, db:
                 db.create_collation("ratio", compare_ratio)
+                self.assertEqual(db.execute("select hc from samples where n=257").fetchone()[0],
+                                 str(reference(257).hc))
+                db.execute("alter table samples drop column hc")  # original checkpoint schema
                 db.execute("delete from samples where n > 367")
-            resumed = census(9, path, 5)
+            with closing(sqlite3.connect(path)) as reader:
+                reader.create_collation("ratio", compare_ratio)
+                reader.execute("begin")
+                snapshot = reader.execute("select count(*) from samples").fetchone()
+                resumed = census(9, path, 5)
+                self.assertEqual(reader.execute("select count(*) from samples").fetchone(), snapshot)
+                reader.rollback()
+                for n, hc in reader.execute("select n,hc from samples"):
+                    self.assertEqual(int(hc), reference(n).hc)
             self.assertEqual(first["quantiles"], resumed["quantiles"])
             self.assertEqual(resumed["resumed_after"], "367")
             scores = sorted(Fraction(reference(n).ht, n) for n in range(257, 512, 2))
@@ -43,3 +54,4 @@ class Experiments(unittest.TestCase):
         report = estimate(2, 10, 0, Fraction(3, 4), Fraction(1))
         self.assertEqual(report["tail_probability"], 1)
         self.assertEqual(report["ess"], 10)
+        self.assertEqual(set(report["weighted_gain_quantiles"].values()), {"8/3"})
