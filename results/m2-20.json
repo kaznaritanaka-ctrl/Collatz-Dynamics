@@ -1,0 +1,916 @@
+{
+  "bits": 20,
+  "budget": 1024,
+  "threshold": "256",
+  "seeds": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19
+  ],
+  "metadata": {
+    "commit": "db8aa1ab20457d061061402867f5fc79185b2435",
+    "tracked_changes": false,
+    "python": "3.12.14",
+    "platform": "Windows-11-10.0.26300-SP0",
+    "cpu": "AMD64 Family 25 Model 33 Stepping 0, AuthenticAMD"
+  },
+  "estimates": [
+    {
+      "seed": 0,
+      "p": "3/4",
+      "mixture_uniform": "1/10",
+      "draws": 1024,
+      "hits": 182,
+      "tail_probability": 0.0055448083104147625,
+      "interval95": [
+        0,
+        0.42995153197935837
+      ],
+      "interval_method": "Hoeffding, bounded iid contributions",
+      "contribution_variance": 0.0026726458423761115,
+      "weighted_gain_quantiles": {
+        "0.5": "1396808/620803",
+        "0.9": "463636/33881",
+        "0.99": "73127114/556027",
+        "0.999": "1241055674/637057"
+      },
+      "ess": 169.4995012042788,
+      "seconds": 0.06324000004678965
+    },
+    {
+      "seed": 0,
+      "p": "17/20",
+      "mixture_uniform": "1/10",
+      "draws": 1024,
+      "hits": 452,
+      "tail_probability": 0.0036676042593185585,
+      "interval95": [
+        0,
+        0.42807432792826217
+      ],
+      "interval_method": "Hoeffding, bounded iid contributions",
+      "contribution_variance": 0.0006328992415397349,
+      "weighted_gain_quantiles": {
+        "0.5": "1775618/789163",
+        "0.9": "11389076/888767",
+        "0.99": "4732994/45547",
+        "0.999": "757303424/674031"
+      },
+      "ess": 131.10252330064296,
+      "seconds": 0.06731780001427978
+    },
+    {
+      "seed": 1,
+      "p": "3/4",
+      "mixture_uniform": "1/10",
+      "draws": 1024,
+      "hits": 174,
+      "tail_probability": 0.004818008830969266,
+      "interval95": [
+        0,
+        0.4292247324999129
+      ],
+      "interval_method": "Hoeffding, bounded iid contributions",
+      "contribution_variance": 0.0021934390948396437,
+      "weighted_gain_quantiles": {
+        "0.5": "278818/122249",
+        "0.9": "8820170/595453",
+        "0.99": "124907498/1014207",
+        "0.999": "143870920/128051"
+      },
+      "ess": 185.59068810201802,
+      "seconds": 0.06340350001119077
+    },
+    {
+      "seed": 1,
+      "p": "17/20",
+      "mixture_uniform": "1/10",
+      "draws": 1024,
+      "hits": 455,
+      "tail_probability": 0.011901913646038518,
+      "interval95": [
+        0,
+        0.43630863731498215
+      ],
+      "interval_method": "Hoeffding, bounded iid contributions",
+      "contribution_variance": 0.07854241279145982,
+      "weighted_gain_quantiles": {
+        "0.5": "328930/146191",
+        "0.9": "11835224/923583",
+        "0.99": "296639576/770845",
+        "0.999": "585348362/685295"
+      },
+      "ess": 122.45391390168078,
+      "seconds": 0.0747817000374198
+    },
+    {
+      "seed": 2,
+      "p": "3/4",
+      "mixture_uniform": "1/10",
+      "draws": 1024,
+      "hits": 167,
+      "tail_probability": 0.0052444566065229315,
+      "interval95": [
+        0,
+        0.42965118027546656
+      ],
+      "interval_method": "Hoeffding, bounded iid contributions",
+      "contribution_variance": 0.0014985805594431702,
+      "weighted_gain_quantiles": {
+        "0.5": "2448656/859883",
+        "0.9": "7332920/635099",
+        "0.99": "96707348/735323",
+        "0.999": "1463175170/1028967"
+      },
+      "ess": 190.71925268447512,
+      "seconds": 0.06397589994594455
+    },
+    {
+      "seed": 2,
+      "p": "17/20",
+      "mixture_uniform": "1/10",
+      "draws": 1024,
+      "hits": 467,
+      "tail_probability": 0.0035063167516528816,
+      "interval95": [
+        0,
+        0.42791304042059647
+      ],
+      "interval_method": "Hoeffding, bounded iid contributions",
+      "contribution_variance": 0.0006418480292085823,
+      "weighted_gain_quantiles": {
+        "0.5": "1757204/780979",
+        "0.9": "9743084/843835",
+        "0.99": "66430124/682665",
+        "0.999": "1219059224/868991"
+      },
+      "ess": 125.66101989939176,
+      "seconds": 0.06793309992644936
+    },
+    {
+      "seed": 3,
+      "p": "3/4",
+      "mixture_uniform": "1/10",
+      "draws": 1024,
+      "hits": 187,
+      "tail_probability": 0.0056218109968021275,
+      "interval95": [
+        0,
+        0.43002853466574575
+      ],
+      "interval_method": "Hoeffding, bounded iid contributions",
+      "contribution_variance": 0.0024801598164920454,
+      "weighted_gain_quantiles": {
+        "0.5": "1529522/679787",
+        "0.9": "10569770/977573",
+        "0.99": "76114160/695273",
+        "0.999": "1142531720/814439"
+      },
+      "ess": 170.3691915244981,
+      "seconds": 0.06104209995828569
+    },
+    {
+      "seed": 3,
+      "p": "17/20",
+      "mixture_uniform": "1/10",
+      "draws": 1024,
+      "hits": 486,
+      "tail_probability": 0.011851905601640874,
+      "interval95": [
+        0,
+        0.4362586292705845
+      ],
+      "interval_method": "Hoeffding, bounded iid contributions",
+      "contribution_variance": 0.03960897701527287,
+      "weighted_gain_quantiles": {
+        "0.5": "270844/120375",
+        "0.9": "7442360/774369",
+        "0.99": "289635344/881903",
+        "0.999": "1241055674/637057"
+      },
+      "ess": 128.64125106469822,
+      "seconds": 0.06446230004075915
+    },
+    {
+      "seed": 4,
+      "p": "3/4",
+      "mixture_uniform": "1/10",
+      "draws": 1024,
+      "hits": 180,
+      "tail_probability": 0.007259812152829708,
+      "interval95": [
+        0,
+        0.43166653582177333
+      ],
+      "interval_method": "Hoeffding, bounded iid contributions",
+      "contribution_variance": 0.0030755282714925486,
+      "weighted_gain_quantiles": {
+        "0.5": "1194164/530739",
+        "0.9": "14889986/1032859",
+        "0.99": "116385578/797353",
+        "0.999": "279832336/177311"
+      },
+      "ess": 175.52639961187927,
+      "seconds": 0.06187890004366636
+    },
+    {
+      "seed": 4,
+      "p": "17/20",
+      "mixture_uniform": "1/10",
+      "draws": 1024,
+      "hits": 487,
+      "tail_probability": 0.0030216080215397347,
+      "interval95": [
+        0,
+        0.42742833169048333
+      ],
+      "interval_method": "Hoeffding, bounded iid contributions",
+      "contribution_variance": 0.0002749352292221842,
+      "weighted_gain_quantiles": {
+        "0.5": "1713914/761739",
+        "0.9": "8218016/961961",
+        "0.99": "54163106/609435",
+        "0.999": "852779096/810523"
+      },
+      "ess": 125.92976920617201,
+      "seconds": 0.0647266999585554
+    },
+    {
+      "seed": 5,
+      "p": "3/4",
+      "mixture_uniform": "1/10",
+      "draws": 1024,
+      "hits": 172,
+      "tail_probability": 0.0044553492936183344,
+      "interval95": [
+        0,
+        0.42886207296256196
+      ],
+      "interval_method": "Hoeffding, bounded iid contributions",
+      "contribution_variance": 0.0005473558707525712,
+      "weighted_gain_quantiles": {
+        "0.5": "246256/109447",
+        "0.9": "12035060/939177",
+        "0.99": "92343068/843519",
+        "0.999": "60416336/71697"
+      },
+      "ess": 175.6706923539869,
+      "seconds": 0.06142229994293302
+    },
+    {
+      "seed": 5,
+      "p": "17/20",
+      "mixture_uniform": "1/10",
+      "draws": 1024,
+      "hits": 445,
+      "tail_probability": 0.0035058014173119426,
+      "interval95": [
+        0,
+        0.42791252508625555
+      ],
+      "interval_method": "Hoeffding, bounded iid contributions",
+      "contribution_variance": 0.0004741427291524153,
+      "weighted_gain_quantiles": {
+        "0.5": "1198232/532547",
+        "0.9": "1546792/135795",
+        "0.99": "7970944/48541",
+        "0.999": "801052172/658667"
+      },
+      "ess": 136.48371021820373,
+      "seconds": 0.06441969994921237
+    },
+    {
+      "seed": 6,
+      "p": "3/4",
+      "mixture_uniform": "1/10",
+      "draws": 1024,
+      "hits": 169,
+      "tail_probability": 0.003290426844270118,
+      "interval95": [
+        0,
+        0.4276971505132137
+      ],
+      "interval_method": "Hoeffding, bounded iid contributions",
+      "contribution_variance": 0.00023099774696489167,
+      "weighted_gain_quantiles": {
+        "0.5": "1330442/591307",
+        "0.9": "10230704/983417",
+        "0.99": "85483268/822631",
+        "0.999": "640151828/1026729"
+      },
+      "ess": 188.54465103413924,
+      "seconds": 0.0600592999253422
+    },
+    {
+      "seed": 6,
+      "p": "17/20",
+      "mixture_uniform": "1/10",
+      "draws": 1024,
+      "hits": 441,
+      "tail_probability": 0.0036497794931789757,
+      "interval95": [
+        0,
+        0.42805650316212257
+      ],
+      "interval_method": "Hoeffding, bounded iid contributions",
+      "contribution_variance": 0.0006590707202477148,
+      "weighted_gain_quantiles": {
+        "0.5": "1482722/658987",
+        "0.9": "6813962/797609",
+        "0.99": "4941656/50099",
+        "0.999": "461452544/779711"
+      },
+      "ess": 126.84049418026795,
+      "seconds": 0.06456440000329167
+    },
+    {
+      "seed": 7,
+      "p": "3/4",
+      "mixture_uniform": "1/10",
+      "draws": 1024,
+      "hits": 191,
+      "tail_probability": 0.006408668057069021,
+      "interval95": [
+        0,
+        0.43081539172601263
+      ],
+      "interval_method": "Hoeffding, bounded iid contributions",
+      "contribution_variance": 0.0027521432038880938,
+      "weighted_gain_quantiles": {
+        "0.5": "2272400/897737",
+        "0.9": "193060/16949",
+        "0.99": "109410416/779035",
+        "0.999": "1077442316/568275"
+      },
+      "ess": 178.89733909232214,
+      "seconds": 0.06104389997199178
+    },
+    {
+      "seed": 7,
+      "p": "17/20",
+      "mixture_uniform": "1/10",
+      "draws": 1024,
+      "hits": 505,
+      "tail_probability": 0.007287861375369178,
+      "interval95": [
+        0,
+        0.4316945850443128
+      ],
+      "interval_method": "Hoeffding, bounded iid contributions",
+      "contribution_variance": 0.008813286516452884,
+      "weighted_gain_quantiles": {
+        "0.5": "1458116/648051",
+        "0.9": "7159508/744939",
+        "0.99": "98770184/593381",
+        "0.999": "510932204/851695"
+      },
+      "ess": 115.94173346903558,
+      "seconds": 0.07182810001540929
+    },
+    {
+      "seed": 8,
+      "p": "3/4",
+      "mixture_uniform": "1/10",
+      "draws": 1024,
+      "hits": 168,
+      "tail_probability": 0.003643977985114144,
+      "interval95": [
+        0,
+        0.42805070165405773
+      ],
+      "interval_method": "Hoeffding, bounded iid contributions",
+      "contribution_variance": 0.0005466493033646955,
+      "weighted_gain_quantiles": {
+        "0.5": "1513232/672547",
+        "0.9": "5780240/601427",
+        "0.99": "66895136/762963",
+        "0.999": "60416336/45371"
+      },
+      "ess": 194.1257307692973,
+      "seconds": 0.06820730003528297
+    },
+    {
+      "seed": 8,
+      "p": "17/20",
+      "mixture_uniform": "1/10",
+      "draws": 1024,
+      "hits": 463,
+      "tail_probability": 0.003094785339658893,
+      "interval95": [
+        0,
+        0.4275015090086025
+      ],
+      "interval_method": "Hoeffding, bounded iid contributions",
+      "contribution_variance": 0.00044422569319086264,
+      "weighted_gain_quantiles": {
+        "0.5": "1826144/749761",
+        "0.9": "16960184/992639",
+        "0.99": "62744300/603807",
+        "0.999": "771990020/965147"
+      },
+      "ess": 108.34910583643075,
+      "seconds": 0.07282440003473312
+    },
+    {
+      "seed": 9,
+      "p": "3/4",
+      "mixture_uniform": "1/10",
+      "draws": 1024,
+      "hits": 181,
+      "tail_probability": 0.004245961673520048,
+      "interval95": [
+        0,
+        0.42865268534246365
+      ],
+      "interval_method": "Hoeffding, bounded iid contributions",
+      "contribution_variance": 0.0007427124293305975,
+      "weighted_gain_quantiles": {
+        "0.5": "1948616/800049",
+        "0.9": "10808396/936107",
+        "0.99": "96743024/883711",
+        "0.999": "785412368/736433"
+      },
+      "ess": 182.81786074495787,
+      "seconds": 0.07163609995041043
+    },
+    {
+      "seed": 9,
+      "p": "17/20",
+      "mixture_uniform": "1/10",
+      "draws": 1024,
+      "hits": 461,
+      "tail_probability": 0.01849599711415135,
+      "interval95": [
+        0,
+        0.44290272078309495
+      ],
+      "interval_method": "Hoeffding, bounded iid contributions",
+      "contribution_variance": 0.11326379190398038,
+      "weighted_gain_quantiles": {
+        "0.5": "2665736/789847",
+        "0.9": "10952360/562119",
+        "0.99": "785412368/919507",
+        "0.999": "801052172/731023"
+      },
+      "ess": 124.31820372307106,
+      "seconds": 0.06850940000731498
+    },
+    {
+      "seed": 10,
+      "p": "3/4",
+      "mixture_uniform": "1/10",
+      "draws": 1024,
+      "hits": 190,
+      "tail_probability": 0.009716629774485662,
+      "interval95": [
+        0,
+        0.4341233534434293
+      ],
+      "interval_method": "Hoeffding, bounded iid contributions",
+      "contribution_variance": 0.013587831742730332,
+      "weighted_gain_quantiles": {
+        "0.5": "280636/124727",
+        "0.9": "8730746/717767",
+        "0.99": "19354694/87209",
+        "0.999": "852779096/960619"
+      },
+      "ess": 199.3667713975071,
+      "seconds": 0.06380949995946139
+    },
+    {
+      "seed": 10,
+      "p": "17/20",
+      "mixture_uniform": "1/10",
+      "draws": 1024,
+      "hits": 484,
+      "tail_probability": 0.003184228983944561,
+      "interval95": [
+        0,
+        0.42759095265288816
+      ],
+      "interval_method": "Hoeffding, bounded iid contributions",
+      "contribution_variance": 0.0004552390058121863,
+      "weighted_gain_quantiles": {
+        "0.5": "1684232/738461",
+        "0.9": "10486664/850513",
+        "0.99": "63561176/611665",
+        "0.999": "620842076/776179"
+      },
+      "ess": 109.41521714813739,
+      "seconds": 0.07609459990635514
+    },
+    {
+      "seed": 11,
+      "p": "3/4",
+      "mixture_uniform": "1/10",
+      "draws": 1024,
+      "hits": 166,
+      "tail_probability": 0.0038149176473646885,
+      "interval95": [
+        0,
+        0.4282216413163083
+      ],
+      "interval_method": "Hoeffding, bounded iid contributions",
+      "contribution_variance": 0.0007034180442582247,
+      "weighted_gain_quantiles": {
+        "0.5": "2512484/992585",
+        "0.9": "9817442/907995",
+        "0.99": "60618536/553727",
+        "0.999": "508405328/543615"
+      },
+      "ess": 187.1461987278761,
+      "seconds": 0.06383810006082058
+    },
+    {
+      "seed": 11,
+      "p": "17/20",
+      "mixture_uniform": "1/10",
+      "draws": 1024,
+      "hits": 477,
+      "tail_probability": 0.013855139469931827,
+      "interval95": [
+        0,
+        0.43826186313887544
+      ],
+      "interval_method": "Hoeffding, bounded iid contributions",
+      "contribution_variance": 0.082525198768877,
+      "weighted_gain_quantiles": {
+        "0.5": "2351744/734089",
+        "0.9": "16652168/800335",
+        "0.99": "296639576/541391",
+        "0.999": "1077442316/757699"
+      },
+      "ess": 110.87522461178575,
+      "seconds": 0.07270289992447942
+    },
+    {
+      "seed": 12,
+      "p": "3/4",
+      "mixture_uniform": "1/10",
+      "draws": 1024,
+      "hits": 191,
+      "tail_probability": 0.0057850207396816546,
+      "interval95": [
+        0,
+        0.4301917444086253
+      ],
+      "interval_method": "Hoeffding, bounded iid contributions",
+      "contribution_variance": 0.002640187723885038,
+      "weighted_gain_quantiles": {
+        "0.5": "1361924/605299",
+        "0.9": "7803944/685119",
+        "0.99": "92454128/740591",
+        "0.999": "1241055674/588543"
+      },
+      "ess": 180.5570497841882,
+      "seconds": 0.06570889998693019
+    },
+    {
+      "seed": 12,
+      "p": "17/20",
+      "mixture_uniform": "1/10",
+      "draws": 1024,
+      "hits": 478,
+      "tail_probability": 0.003947306060762702,
+      "interval95": [
+        0,
+        0.4283540297297063
+      ],
+      "interval_method": "Hoeffding, bounded iid contributions",
+      "contribution_variance": 0.0006660632182597567,
+      "weighted_gain_quantiles": {
+        "0.5": "1474136/655171",
+        "0.9": "1561372/137075",
+        "0.99": "102425138/1038399",
+        "0.999": "719354600/960383"
+      },
+      "ess": 117.96596334784172,
+      "seconds": 0.0674589000409469
+    },
+    {
+      "seed": 13,
+      "p": "3/4",
+      "mixture_uniform": "1/10",
+      "draws": 1024,
+      "hits": 178,
+      "tail_probability": 0.003820368785133226,
+      "interval95": [
+        0,
+        0.4282270924540768
+      ],
+      "interval_method": "Hoeffding, bounded iid contributions",
+      "contribution_variance": 0.00063568251971544,
+      "weighted_gain_quantiles": {
+        "0.5": "292768/130119",
+        "0.9": "8833292/689321",
+        "0.99": "56864186/584361",
+        "0.999": "965033432/953279"
+      },
+      "ess": 166.2714070562729,
+      "seconds": 0.06321090005803853
+    },
+    {
+      "seed": 13,
+      "p": "17/20",
+      "mixture_uniform": "1/10",
+      "draws": 1024,
+      "hits": 495,
+      "tail_probability": 0.00978605754452733,
+      "interval95": [
+        0,
+        0.43419278121347094
+      ],
+      "interval_method": "Hoeffding, bounded iid contributions",
+      "contribution_variance": 0.03544439188805828,
+      "weighted_gain_quantiles": {
+        "0.5": "1207016/536451",
+        "0.9": "8384138/654271",
+        "0.99": "314635832/1009279",
+        "0.999": "1234075202/844647"
+      },
+      "ess": 118.94815779705786,
+      "seconds": 0.06733039999380708
+    },
+    {
+      "seed": 14,
+      "p": "3/4",
+      "mixture_uniform": "1/10",
+      "draws": 1024,
+      "hits": 183,
+      "tail_probability": 0.005879396746930221,
+      "interval95": [
+        0,
+        0.43028612041587383
+      ],
+      "interval_method": "Hoeffding, bounded iid contributions",
+      "contribution_variance": 0.002885298898417994,
+      "weighted_gain_quantiles": {
+        "0.5": "299536/118335",
+        "0.9": "11814416/921959",
+        "0.99": "60506432/581023",
+        "0.999": "801052172/833627"
+      },
+      "ess": 192.98302785770503,
+      "seconds": 0.06306539999786764
+    },
+    {
+      "seed": 14,
+      "p": "17/20",
+      "mixture_uniform": "1/10",
+      "draws": 1024,
+      "hits": 469,
+      "tail_probability": 0.00382281812377475,
+      "interval95": [
+        0,
+        0.4282295417927184
+      ],
+      "interval_method": "Hoeffding, bounded iid contributions",
+      "contribution_variance": 0.0006546907583390288,
+      "weighted_gain_quantiles": {
+        "0.5": "1423196/632531",
+        "0.9": "8742842/996027",
+        "0.99": "63206000/591983",
+        "0.999": "1015147808/1016463"
+      },
+      "ess": 125.6762951893745,
+      "seconds": 0.06569710001349449
+    },
+    {
+      "seed": 15,
+      "p": "3/4",
+      "mixture_uniform": "1/10",
+      "draws": 1024,
+      "hits": 182,
+      "tail_probability": 0.004405450793952791,
+      "interval95": [
+        0,
+        0.4288121744628964
+      ],
+      "interval_method": "Hoeffding, bounded iid contributions",
+      "contribution_variance": 0.0007542679495065719,
+      "weighted_gain_quantiles": {
+        "0.5": "377584/167815",
+        "0.9": "12699908/1044079",
+        "0.99": "76704650/788251",
+        "0.999": "1241055674/1034383"
+      },
+      "ess": 194.5014283423279,
+      "seconds": 0.06365250004455447
+    },
+    {
+      "seed": 15,
+      "p": "17/20",
+      "mixture_uniform": "1/10",
+      "draws": 1024,
+      "hits": 467,
+      "tail_probability": 0.003761143570750698,
+      "interval95": [
+        0,
+        0.4281678672396943
+      ],
+      "interval_method": "Hoeffding, bounded iid contributions",
+      "contribution_variance": 0.0006438015985315993,
+      "weighted_gain_quantiles": {
+        "0.5": "2643344/1044283",
+        "0.9": "1345588/118131",
+        "0.99": "69334370/844457",
+        "0.999": "1399161680/777439"
+      },
+      "ess": 128.77363472998567,
+      "seconds": 0.06675100000575185
+    },
+    {
+      "seed": 16,
+      "p": "3/4",
+      "mixture_uniform": "1/10",
+      "draws": 1024,
+      "hits": 190,
+      "tail_probability": 0.004124938504461719,
+      "interval95": [
+        0,
+        0.4285316621734053
+      ],
+      "interval_method": "Hoeffding, bounded iid contributions",
+      "contribution_variance": 0.0005354241959958291,
+      "weighted_gain_quantiles": {
+        "0.5": "1221236/542771",
+        "0.9": "10620314/982251",
+        "0.99": "85196636/808831",
+        "0.999": "555870680/650783"
+      },
+      "ess": 189.91213472024862,
+      "seconds": 0.06357549992389977
+    },
+    {
+      "seed": 16,
+      "p": "17/20",
+      "mixture_uniform": "1/10",
+      "draws": 1024,
+      "hits": 491,
+      "tail_probability": 0.005737142409962412,
+      "interval95": [
+        0,
+        0.43014386607890603
+      ],
+      "interval_method": "Hoeffding, bounded iid contributions",
+      "contribution_variance": 0.0048271037647937744,
+      "weighted_gain_quantiles": {
+        "0.5": "1784924/793299",
+        "0.9": "8686628/634791",
+        "0.99": "98770184/563255",
+        "0.999": "508405328/815423"
+      },
+      "ess": 122.3217928680503,
+      "seconds": 0.06652049999684095
+    },
+    {
+      "seed": 17,
+      "p": "3/4",
+      "mixture_uniform": "1/10",
+      "draws": 1024,
+      "hits": 157,
+      "tail_probability": 0.004037092514040238,
+      "interval95": [
+        0,
+        0.4284438161829838
+      ],
+      "interval_method": "Hoeffding, bounded iid contributions",
+      "contribution_variance": 0.0006127530994019974,
+      "weighted_gain_quantiles": {
+        "0.5": "310210/137871",
+        "0.9": "6568280/539987",
+        "0.99": "84514346/902655",
+        "0.999": "691858340/758511"
+      },
+      "ess": 190.5317672998085,
+      "seconds": 0.06190329999662936
+    },
+    {
+      "seed": 17,
+      "p": "17/20",
+      "mixture_uniform": "1/10",
+      "draws": 1024,
+      "hits": 471,
+      "tail_probability": 0.004559437944292213,
+      "interval95": [
+        0,
+        0.4289661616132358
+      ],
+      "interval_method": "Hoeffding, bounded iid contributions",
+      "contribution_variance": 0.0008588539302479675,
+      "weighted_gain_quantiles": {
+        "0.5": "2353130/979361",
+        "0.9": "6725024/681007",
+        "0.99": "90864746/983721",
+        "0.999": "743407226/882217"
+      },
+      "ess": 138.14738111847558,
+      "seconds": 0.06877620005980134
+    },
+    {
+      "seed": 18,
+      "p": "3/4",
+      "mixture_uniform": "1/10",
+      "draws": 1024,
+      "hits": 180,
+      "tail_probability": 0.0047626653355440736,
+      "interval95": [
+        0,
+        0.4291693890044877
+      ],
+      "interval_method": "Hoeffding, bounded iid contributions",
+      "contribution_variance": 0.0005980229263055004,
+      "weighted_gain_quantiles": {
+        "0.5": "2160620/899237",
+        "0.9": "10383056/853607",
+        "0.99": "97371800/877481",
+        "0.999": "1180126250/997023"
+      },
+      "ess": 196.17645836630885,
+      "seconds": 0.06563109997659922
+    },
+    {
+      "seed": 18,
+      "p": "17/20",
+      "mixture_uniform": "1/10",
+      "draws": 1024,
+      "hits": 482,
+      "tail_probability": 0.004785761291805154,
+      "interval95": [
+        0,
+        0.42919248496074874
+      ],
+      "interval_method": "Hoeffding, bounded iid contributions",
+      "contribution_variance": 0.0005760567747448446,
+      "weighted_gain_quantiles": {
+        "0.5": "297520/132231",
+        "0.9": "11333924/884463",
+        "0.99": "114996752/1008599",
+        "0.999": "1399161680/933983"
+      },
+      "ess": 132.41807019068352,
+      "seconds": 0.06825429992750287
+    },
+    {
+      "seed": 19,
+      "p": "3/4",
+      "mixture_uniform": "1/10",
+      "draws": 1024,
+      "hits": 173,
+      "tail_probability": 0.005276444947962844,
+      "interval95": [
+        0,
+        0.4296831686169065
+      ],
+      "interval_method": "Hoeffding, bounded iid contributions",
+      "contribution_variance": 0.0012800553111222115,
+      "weighted_gain_quantiles": {
+        "0.5": "1350476/600211",
+        "0.9": "7443818/611965",
+        "0.99": "143828450/1038079",
+        "0.999": "785412368/736433"
+      },
+      "ess": 187.12327776308078,
+      "seconds": 0.06317280000075698
+    },
+    {
+      "seed": 19,
+      "p": "17/20",
+      "mixture_uniform": "1/10",
+      "draws": 1024,
+      "hits": 488,
+      "tail_probability": 0.004103219557839399,
+      "interval95": [
+        0,
+        0.428509943226783
+      ],
+      "interval_method": "Hoeffding, bounded iid contributions",
+      "contribution_variance": 0.0006827444843823315,
+      "weighted_gain_quantiles": {
+        "0.5": "268432/106047",
+        "0.9": "11355146/737599",
+        "0.99": "78476120/755199",
+        "0.999": "1241055674/872761"
+      },
+      "ess": 112.9399278071243,
+      "seconds": 0.06836809997912496
+    }
+  ]
+}
