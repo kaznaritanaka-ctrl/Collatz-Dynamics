@@ -1,0 +1,33 @@
+{
+  "bits": 20,
+  "population": 262144,
+  "threshold": "256",
+  "positives": 1265,
+  "delta": {
+    "4": {
+      "captured": 1222,
+      "lower": 260673,
+      "peak_recovered": 261256,
+      "capture_rate": 0.9660079051383399
+    },
+    "8": {
+      "captured": 1265,
+      "lower": 244602,
+      "peak_recovered": 262128,
+      "capture_rate": 1.0
+    },
+    "12": {
+      "captured": 1265,
+      "lower": 179633,
+      "peak_recovered": 262144,
+      "capture_rate": 1.0
+    }
+  },
+  "metadata": {
+    "commit": "44fb863e80f8aed348a3917b68877c3b27faf89d",
+    "tracked_changes": false,
+    "python": "3.12.14",
+    "platform": "Windows-11-10.0.26300-SP0",
+    "cpu": "AMD64 Family 25 Model 33 Stepping 0, AuthenticAMD"
+  }
+}
